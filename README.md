@@ -102,7 +102,7 @@ Contracts already deployed are unaffected and keep the old behaviour.
 | Tools | [PrivateXDCNode_SetupScript](https://github.com/CoinClubQuincy/PrivateXDCNode_SetupScript) | Private XDC network setup scripts |
 | Tools | [WebApp_to_XDCPay](https://github.com/CoinClubQuincy/WebApp_to_XDCPay) | Working web app connected to XDCPay |
 | Multi-chain | [CoinClub_Framework](https://github.com/CoinClubQuincy/CoinClub_Framework) | Python library with an XDC adapter |
-| Interfaces | [Contract_Interface_Model_Language](https://github.com/CoinClubQuincy/Interface-Model-Language) | Interface documents for smart contracts and APIs |
+| Interfaces | [Interface-Model-Language](https://github.com/CoinClubQuincy/Interface-Model-Language) | Interface documents for smart contracts and APIs |
 
 </details>
 
